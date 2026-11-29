@@ -5,7 +5,7 @@ You can put these things into Aircraft Folders, and you will see a small pad on 
 
 Now it can support A320CEO/NEO A321CEO/XLR and B738
 
-目前支持A320CEO/NEO A321CEO/XLR 以及 B738
+目前支持A320CEO/NEO B738
 
 There are also route flight UIs
 
