@@ -1,0 +1,15 @@
+New Aircraft Support:
+
+Airbus A321 CEO
+
+Airbus A321 NEO XLR
+
+Boeing 737-900ER
+
+Boeing 737 MAX 9
+
+New Route:
+
+KIAD-KLGA (A321CEO/XLR,B738,A320CEO/NEO)
+
+2026.12.5
